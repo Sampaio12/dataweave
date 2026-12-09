@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+.pytest_cache/
+*.db
+examples/customers_clean.csv
+examples/profile.html
+examples/validation.json
