@@ -1,0 +1,1 @@
+[{"op":"trim"},{"op":"cast","types":{"age":"int","id":"int"}},{"on":["id"],"op":"dedupe"},{"op":"filter","where":"plan != 'enterprise'"},{"op":"fill_missing","values":{"city":"unknown"}},{"by":"id","op":"sort"}]

@@ -1,0 +1,10 @@
+id,name,email,age,plan,signup_date,city
+1,  Ana Souza  ,ana@example.com,34,pro,2024-01-15,São Paulo
+2,Bruno Lima,bruno@example.com,28,free,2024-02-03,
+3,Carla Mendes,carla@example.com,,team,2024-02-20,Recife
+4,Diego Prado,diego@example.com,41,pro,2024-03-01,Brasília
+4,Diego Prado,diego@example.com,41,pro,2024-03-01,Brasília
+5,Elisa Rocha,elisa@example.com,25,free,2024-03-11,Curitiba
+6,Fabio Nunes,fabio@example.com,37,enterprise,2024-03-15,São Paulo
+7,  Gabi Teles,gabi@example.com,31,pro,2024-04-02,
+8,Heitor Melo,heitor@example.com,29,free,2024-04-09,Fortaleza
